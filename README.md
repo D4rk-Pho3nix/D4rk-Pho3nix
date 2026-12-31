@@ -89,30 +89,3 @@
 <br>
 <br>
 <br>
-
-<details>
-<summary align="center"><h3>Coding Hours 📈</h3></summary>
-  
-```
-# ✔ Coding Hours - Last 30 Days #
-
-Hours Coded
-    2.84 ┼╮
-    2.65 ┤│
-    2.46 ┤│
-    2.27 ┤│
-    2.08 ┤│
-    1.89 ┤│
-    1.70 ┤│
-    1.51 ┤│
-    1.32 ┤│
-    1.13 ┤│
-    0.95 ┤│
-    0.76 ┤│
-    0.57 ┤│
-    0.38 ┤│
-    0.19 ┤│
-    0.00 ┤╰────────────────────────────
-
-Chart last updated - Wed May 13 05:47:31 EDT 2026
-```
